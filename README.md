@@ -1,6 +1,6 @@
 Blog: [blog.xlab.app](https://blog.xlab.app)
 
-Reading Sharing: [daily.xlab.app](https://daily.xlab.app) 或 [@tm_daily](https://t.me/tm_daily)
+Reading Sharing: [daily.xlab.app](https://daily.xlab.app) or [@tm_daily](https://t.me/tm_daily)
 
 Build my Pi Agent stack
 
